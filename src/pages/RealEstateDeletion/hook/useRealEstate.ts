@@ -1,0 +1,42 @@
+import { useQueryClient, useQuery, useMutation } from '@tanstack/react-query';
+//import { useNavigate } from 'react-router-dom';
+import { RealEstate } from '../../../interface/realEstate.ts';
+import {
+    fetchRealEstate,
+    deleteRealEstate,
+} from '../../../service/realEstate.ts';
+
+export function useRealEstate(selectedRealEstateId: number) {
+    const queryClient = useQueryClient();
+
+    const {
+        data: realEstate,
+        isLoading: isRealEstateLoading,
+        isError: isRealEstateError,
+    } = useQuery<RealEstate>({
+        queryKey: ['realEstate', selectedRealEstateId],
+        queryFn: () => fetchRealEstate(selectedRealEstateId),
+        enabled: !!selectedRealEstateId,
+        staleTime: 60 * 1000,
+    });
+
+    const deletion = useMutation({
+        mutationFn: deleteRealEstate,
+        onSuccess: () => {
+            queryClient.removeQueries({
+                queryKey: ['realEstate', selectedRealEstateId],
+            });
+        },
+        onError: (error) => {
+            console.error('処理エラー:', error);
+            console.log('処理に失敗しました。');
+        },
+    });
+
+    return {
+        realEstate,
+        isRealEstateLoading,
+        isRealEstateError,
+        deletion,
+    };
+}

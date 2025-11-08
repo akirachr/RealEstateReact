@@ -1,0 +1,168 @@
+/* body {
+    font-family: 'Meiryo', 'Hiragino Kaku Gothic ProN', sans-serif;
+    font-size: 16px;
+    background-color: #fafafa;
+    color: #f4f6f8;
+}  */
+
+.allView {
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+}
+
+.leftPane {
+    width: 20%;
+    height: 600px;
+    border: 1px solid;
+    border-color: #aab5bf;
+}
+.rightPane {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    height: 600px;
+    border: 1px solid;
+    border-color: #aab5bf;
+}
+.outletWrapper {
+    flex-grow: 1;
+    overflow-y: auto;
+    min-height: 0;
+}
+
+/* .ulStyle {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+} */
+
+/* .secondCategory {
+    display: block;
+    width: 176px;
+    color: #606060;
+    background-color: #eaeaea;
+    border: 1px solid #000000;
+    margin: 0px 0px 8px 16px;
+    padding: 0px 0px 0px 16px;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition:
+        background-color 0.5s,
+        color 0.5s;
+}
+.secondCategory:hover {
+    background-color: rgb(223, 238, 255);
+    color: #000000;
+    font-weight: 600;
+}
+.secondCategory.highlight {
+    background-color: #cacaca;
+    color: #000000;
+    font-weight: 600;
+} */
+
+.verticalArrayLabelTD {
+    width: 208px;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #000000;
+    background: #eaeaea;
+}
+
+.verticalArrayLabelTD2 {
+    border-radius: 4px;
+    font-size: 16px;
+    color: #000000;
+    background: #eeeeee;
+}
+.verticalArrayInputTD {
+    width: 400px;
+}
+
+.executionButton {
+    width: 160px;
+    text-align: center;
+    background-color: #eaeaea;
+    color: #606060;
+    border: 1px solid;
+    border-radius: 4px;
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+.executionButton:hover {
+    background-color: rgb(223, 238, 255);
+    color: #000;
+    font-weight: 600;
+}
+.executionButton2 {
+    width: 160px;
+    text-align: center;
+    background-color: #eaeaea;
+    color: #606060;
+    border: 1px solid;
+    border-radius: 4px;
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+
+#tableEffects tr:nth-child(even) {
+    background-color: #f0f0f0;
+}
+#tableEffects tr:nth-child(odd) {
+    background-color: #f7f7f7;
+}
+.twoColumnTableTHFirst {
+    width: 160px;
+    font-weight: normal;
+    color: #000;
+    text-align: left;
+    background-color: #eaeaea;
+    border-radius: 4px;
+}
+.twoColumnTableTHSecond {
+    font-weight: normal;
+    color: #000;
+    text-align: left;
+    background-color: #eaeaea;
+    border-radius: 4px;
+}
+.error {
+    color: #ec0606;
+}
+
+.columnTableTH {
+    font-weight: normal;
+    color: #000;
+    text-align: left;
+    background-color: #eaeaea;
+    border-radius: 4px;
+}
+.columnTableTD {
+    text-align: left;
+    border-radius: 4px;
+}
+
+.actionButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    width: 56px;
+    height: 24px;
+    background-color: #eaeaea;
+    color: #606060;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+.actionButton:hover {
+    background-color: rgb(223, 238, 255);
+    color: #000;
+    font-weight: 600;
+}

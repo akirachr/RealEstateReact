@@ -1,0 +1,12 @@
+# ビルドディレクトリ
+build/
+dist/
+
+# node_modulesディレクトリ
+node_modules/
+
+# ログファイル
+*.log
+
+# 意図的にフォーマットしないファイル
+public/
